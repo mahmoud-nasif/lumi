@@ -1,0 +1,3 @@
+.pio/
+# secrets.h holds only empty fallbacks (real values come from firmware/config/.env); secret.h is an unused leftover
+src/secret.h

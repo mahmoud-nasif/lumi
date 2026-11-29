@@ -1,0 +1,222 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1120" viewBox="0 0 1500 1120">
+<rect x="0.0" y="0.0" width="1500.0" height="1120.0" rx="0.0" fill="#ffffff" stroke="none" stroke-width="0" opacity="1.0"/>
+<text x="30.0" y="40.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" fill="#1f2328" text-anchor="start" font-weight="bold">Wiring board v3: what plugs in where</text>
+<text x="30.0" y="64.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#57606a" text-anchor="start" font-weight="normal">Lid seen from above, as it lies on the tray (front of the robot to the right). Female Dupont ends plug onto the pins.</text>
+<rect x="551.5" y="115.0" width="357.0" height="510.0" rx="25.5" fill="#e9ecef" stroke="#3b4148" stroke-width="1.8" opacity="1.0"/>
+<rect x="458.0" y="315.6" width="102.0" height="108.8" rx="0.0" fill="#dfe3e8" stroke="#3b4148" stroke-width="1.0" opacity="1.0"/>
+<rect x="485.2" y="342.8" width="66.3" height="54.4" rx="0.0" fill="#ffffff" stroke="#3b4148" stroke-width="1.0" opacity="1.0"/>
+<text x="509.0" y="448.2" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#b7791f" text-anchor="middle" font-weight="bold">tie</text>
+<rect x="900.0" y="315.6" width="102.0" height="108.8" rx="0.0" fill="#dfe3e8" stroke="#3b4148" stroke-width="1.0" opacity="1.0"/>
+<rect x="908.5" y="342.8" width="66.3" height="54.4" rx="0.0" fill="#ffffff" stroke="#3b4148" stroke-width="1.0" opacity="1.0"/>
+<text x="951.0" y="448.2" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#b7791f" text-anchor="middle" font-weight="bold">tie</text>
+<circle cx="645.0" cy="370.0" r="59.5" fill="#d5dae0" stroke="#3b4148" stroke-width="1.0"/>
+<circle cx="645.0" cy="370.0" r="28.9" fill="#ffffff" stroke="#3b4148" stroke-width="1.0"/>
+<text x="645.0" y="374.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#57606a" text-anchor="middle" font-weight="bold">M3</text>
+<circle cx="815.0" cy="370.0" r="59.5" fill="#d5dae0" stroke="#3b4148" stroke-width="1.0"/>
+<circle cx="815.0" cy="370.0" r="28.9" fill="#ffffff" stroke="#3b4148" stroke-width="1.0"/>
+<text x="815.0" y="374.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#57606a" text-anchor="middle" font-weight="bold">M3</text>
+<path d="M665.2,249.3 L500.5,249.3" stroke="#dc2626" stroke-width="3.0" fill="none" stroke-linecap="round" stroke-dasharray="6 3"/>
+<path d="M665.2,213.6 L665.2,249.3" stroke="#dc2626" stroke-width="3.0" fill="none" stroke-linecap="round" stroke-dasharray="6 3"/>
+<text x="495.4" y="253.3" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#dc2626" text-anchor="end" font-weight="bold">USB-C VBUS in (back wall)</text>
+<path d="M859.5,181.3 L959.5,181.3" stroke="#1f2328" stroke-width="3.0" fill="none" stroke-linecap="round" stroke-dasharray="6 3"/>
+<text x="964.6" y="185.3" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#1f2328" text-anchor="start" font-weight="bold">USB-C GND in (front wall)</text>
+<text x="665.2" y="301.2" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">+5V</text>
+<text x="838.0" y="301.2" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="bold">GND</text>
+<text x="600.5" y="249.2" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#8f1d1d" text-anchor="middle" font-weight="bold">FACE</text>
+<text x="730.0" y="249.2" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#8f1d1d" text-anchor="middle" font-weight="bold">XIAO</text>
+<rect x="632.6" y="148.7" width="22.1" height="22.1" rx="0.0" fill="#2b2f33" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="638.2" y="154.3" width="10.9" height="10.9" rx="0.0" fill="#e3b341" stroke="#7d5a00" stroke-width="0.6" opacity="1.0"/>
+<circle cx="643.6" cy="159.7" r="9.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<text x="643.6" y="164.2" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">a</text>
+<rect x="675.8" y="148.7" width="22.1" height="22.1" rx="0.0" fill="#2b2f33" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="681.4" y="154.3" width="10.9" height="10.9" rx="0.0" fill="#e3b341" stroke="#7d5a00" stroke-width="0.6" opacity="1.0"/>
+<circle cx="686.8" cy="159.7" r="9.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<text x="686.8" y="164.2" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">a</text>
+<rect x="632.6" y="191.8" width="22.1" height="22.1" rx="0.0" fill="#2b2f33" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="638.2" y="197.4" width="10.9" height="10.9" rx="0.0" fill="#e3b341" stroke="#7d5a00" stroke-width="0.6" opacity="1.0"/>
+<circle cx="643.6" cy="202.9" r="9.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<text x="643.6" y="207.4" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+<rect x="675.8" y="191.8" width="22.1" height="22.1" rx="0.0" fill="#2b2f33" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="681.4" y="197.4" width="10.9" height="10.9" rx="0.0" fill="#e3b341" stroke="#7d5a00" stroke-width="0.6" opacity="1.0"/>
+<circle cx="686.8" cy="202.9" r="9.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<text x="686.8" y="207.4" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">2</text>
+<rect x="589.4" y="148.7" width="22.1" height="22.1" rx="0.0" fill="#2b2f33" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="595.0" y="154.3" width="10.9" height="10.9" rx="0.0" fill="#e3b341" stroke="#7d5a00" stroke-width="0.6" opacity="1.0"/>
+<circle cx="600.5" cy="159.7" r="9.5" fill="#8f1d1d" stroke="#ffffff" stroke-width="1.5"/>
+<text x="600.5" y="164.2" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">k</text>
+<rect x="589.4" y="191.8" width="22.1" height="22.1" rx="0.0" fill="#2b2f33" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="595.0" y="197.4" width="10.9" height="10.9" rx="0.0" fill="#e3b341" stroke="#7d5a00" stroke-width="0.6" opacity="1.0"/>
+<circle cx="600.5" cy="202.9" r="9.5" fill="#8f1d1d" stroke="#ffffff" stroke-width="1.5"/>
+<text x="600.5" y="207.4" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">F</text>
+<rect x="719.0" y="148.7" width="22.1" height="22.1" rx="0.0" fill="#2b2f33" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="724.6" y="154.3" width="10.9" height="10.9" rx="0.0" fill="#e3b341" stroke="#7d5a00" stroke-width="0.6" opacity="1.0"/>
+<circle cx="730.0" cy="159.7" r="9.5" fill="#8f1d1d" stroke="#ffffff" stroke-width="1.5"/>
+<text x="730.0" y="164.2" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">k</text>
+<rect x="719.0" y="191.8" width="22.1" height="22.1" rx="0.0" fill="#2b2f33" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="724.6" y="197.4" width="10.9" height="10.9" rx="0.0" fill="#e3b341" stroke="#7d5a00" stroke-width="0.6" opacity="1.0"/>
+<circle cx="730.0" cy="202.9" r="9.5" fill="#8f1d1d" stroke="#ffffff" stroke-width="1.5"/>
+<text x="730.0" y="207.4" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">X</text>
+<rect x="805.3" y="148.7" width="22.1" height="22.1" rx="0.0" fill="#2b2f33" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="810.9" y="154.3" width="10.9" height="10.9" rx="0.0" fill="#e3b341" stroke="#7d5a00" stroke-width="0.6" opacity="1.0"/>
+<circle cx="816.4" cy="159.7" r="9.5" fill="#1f2328" stroke="#ffffff" stroke-width="1.5"/>
+<text x="816.4" y="164.2" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+<rect x="848.5" y="148.7" width="22.1" height="22.1" rx="0.0" fill="#2b2f33" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="854.1" y="154.3" width="10.9" height="10.9" rx="0.0" fill="#e3b341" stroke="#7d5a00" stroke-width="0.6" opacity="1.0"/>
+<circle cx="859.5" cy="159.7" r="9.5" fill="#1f2328" stroke="#ffffff" stroke-width="1.5"/>
+<text x="859.5" y="164.2" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">3</text>
+<rect x="805.3" y="191.8" width="22.1" height="22.1" rx="0.0" fill="#2b2f33" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="810.9" y="197.4" width="10.9" height="10.9" rx="0.0" fill="#e3b341" stroke="#7d5a00" stroke-width="0.6" opacity="1.0"/>
+<circle cx="816.4" cy="202.9" r="9.5" fill="#1f2328" stroke="#ffffff" stroke-width="1.5"/>
+<text x="816.4" y="207.4" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">2</text>
+<rect x="848.5" y="191.8" width="22.1" height="22.1" rx="0.0" fill="#2b2f33" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="854.1" y="197.4" width="10.9" height="10.9" rx="0.0" fill="#e3b341" stroke="#7d5a00" stroke-width="0.6" opacity="1.0"/>
+<circle cx="859.5" cy="202.9" r="9.5" fill="#1f2328" stroke="#ffffff" stroke-width="1.5"/>
+<text x="859.5" y="207.4" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">4</text>
+<rect x="589.4" y="569.2" width="22.1" height="22.1" rx="0.0" fill="#2b2f33" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="595.0" y="574.8" width="10.9" height="10.9" rx="0.0" fill="#e3b341" stroke="#7d5a00" stroke-width="0.6" opacity="1.0"/>
+<rect x="589.4" y="526.1" width="22.1" height="22.1" rx="0.0" fill="#2b2f33" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="595.0" y="531.7" width="10.9" height="10.9" rx="0.0" fill="#e3b341" stroke="#7d5a00" stroke-width="0.6" opacity="1.0"/>
+<rect x="632.6" y="569.2" width="22.1" height="22.1" rx="0.0" fill="#2b2f33" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="638.2" y="574.8" width="10.9" height="10.9" rx="0.0" fill="#e3b341" stroke="#7d5a00" stroke-width="0.6" opacity="1.0"/>
+<rect x="632.6" y="526.1" width="22.1" height="22.1" rx="0.0" fill="#2b2f33" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="638.2" y="531.7" width="10.9" height="10.9" rx="0.0" fill="#e3b341" stroke="#7d5a00" stroke-width="0.6" opacity="1.0"/>
+<rect x="675.8" y="569.2" width="22.1" height="22.1" rx="0.0" fill="#2b2f33" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="681.4" y="574.8" width="10.9" height="10.9" rx="0.0" fill="#e3b341" stroke="#7d5a00" stroke-width="0.6" opacity="1.0"/>
+<rect x="675.8" y="526.1" width="22.1" height="22.1" rx="0.0" fill="#2b2f33" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="681.4" y="531.7" width="10.9" height="10.9" rx="0.0" fill="#e3b341" stroke="#7d5a00" stroke-width="0.6" opacity="1.0"/>
+<rect x="719.0" y="569.2" width="22.1" height="22.1" rx="0.0" fill="#2b2f33" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="724.6" y="574.8" width="10.9" height="10.9" rx="0.0" fill="#e3b341" stroke="#7d5a00" stroke-width="0.6" opacity="1.0"/>
+<rect x="719.0" y="526.1" width="22.1" height="22.1" rx="0.0" fill="#2b2f33" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="724.6" y="531.7" width="10.9" height="10.9" rx="0.0" fill="#e3b341" stroke="#7d5a00" stroke-width="0.6" opacity="1.0"/>
+<rect x="762.1" y="569.2" width="22.1" height="22.1" rx="0.0" fill="#2b2f33" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="767.7" y="574.8" width="10.9" height="10.9" rx="0.0" fill="#e3b341" stroke="#7d5a00" stroke-width="0.6" opacity="1.0"/>
+<rect x="762.1" y="526.1" width="22.1" height="22.1" rx="0.0" fill="#2b2f33" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="767.7" y="531.7" width="10.9" height="10.9" rx="0.0" fill="#e3b341" stroke="#7d5a00" stroke-width="0.6" opacity="1.0"/>
+<rect x="805.3" y="569.2" width="22.1" height="22.1" rx="0.0" fill="#2b2f33" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="810.9" y="574.8" width="10.9" height="10.9" rx="0.0" fill="#e3b341" stroke="#7d5a00" stroke-width="0.6" opacity="1.0"/>
+<rect x="805.3" y="526.1" width="22.1" height="22.1" rx="0.0" fill="#2b2f33" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="810.9" y="531.7" width="10.9" height="10.9" rx="0.0" fill="#e3b341" stroke="#7d5a00" stroke-width="0.6" opacity="1.0"/>
+<path d="M643.6,149.7 L643.6,130.0" stroke="#8a9099" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<path d="M600.5,149.7 L600.5,130.0" stroke="#8a9099" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<path d="M643.6,130.0 L600.5,130.0" stroke="#8a9099" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<rect x="606.8" y="122.3" width="30.6" height="15.3" rx="2.0" fill="#1f2328" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="606.8" y="122.3" width="4.0" height="15.3" rx="0.0" fill="#d9dde2" stroke="none" stroke-width="0" opacity="1.0"/>
+<path d="M686.8,149.7 L686.8,130.0" stroke="#8a9099" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<path d="M730.0,149.7 L730.0,130.0" stroke="#8a9099" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<path d="M686.8,130.0 L730.0,130.0" stroke="#8a9099" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<rect x="693.1" y="122.3" width="30.6" height="15.3" rx="2.0" fill="#1f2328" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="719.7" y="122.3" width="4.0" height="15.3" rx="0.0" fill="#d9dde2" stroke="none" stroke-width="0" opacity="1.0"/>
+<text x="920.5" y="584.3" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2563eb" text-anchor="start" font-weight="normal">outer row: wire from the XIAO</text>
+<text x="920.5" y="541.1" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2563eb" text-anchor="start" font-weight="normal">inner row: wire to the device</text>
+<text x="551.5" y="103.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#57606a" text-anchor="start" font-weight="normal">21 x 30 mm (32 mm with the tie tabs), 8.2 mm high on the tray floor</text>
+<text x="30.0" y="110.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1f2328" text-anchor="start" font-weight="bold">Power: +5V pin  ->  diode  ->  OUT column  ->  board</text>
+<text x="30.0" y="130.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#57606a" text-anchor="start" font-weight="normal">A block = one node. OUT column: its two pins joined underneath.</text>
+<circle cx="40.0" cy="152.0" r="9.0" fill="#dc2626" stroke="#ffffff" stroke-width="1"/>
+<text x="40.0" y="156.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">a</text>
+<text x="58.0" y="156.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#1f2328" text-anchor="start" font-weight="normal">anode of the FACE diode</text>
+<circle cx="40.0" cy="174.0" r="9.0" fill="#dc2626" stroke="#ffffff" stroke-width="1"/>
+<text x="40.0" y="178.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">a</text>
+<text x="58.0" y="178.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#1f2328" text-anchor="start" font-weight="normal">anode of the XIAO diode</text>
+<circle cx="40.0" cy="196.0" r="9.0" fill="#dc2626" stroke="#ffffff" stroke-width="1"/>
+<text x="40.0" y="200.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+<text x="58.0" y="200.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#1f2328" text-anchor="start" font-weight="normal">amp VIN</text>
+<circle cx="40.0" cy="218.0" r="9.0" fill="#dc2626" stroke="#ffffff" stroke-width="1"/>
+<text x="40.0" y="222.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">2</text>
+<text x="58.0" y="222.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#1f2328" text-anchor="start" font-weight="normal">servo red</text>
+<circle cx="40.0" cy="240.0" r="9.0" fill="#8f1d1d" stroke="#ffffff" stroke-width="1"/>
+<text x="40.0" y="244.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">k</text>
+<text x="58.0" y="244.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#1f2328" text-anchor="start" font-weight="normal">FACE out: cathode of the FACE diode</text>
+<circle cx="40.0" cy="262.0" r="9.0" fill="#8f1d1d" stroke="#ffffff" stroke-width="1"/>
+<text x="40.0" y="266.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">F</text>
+<text x="58.0" y="266.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#1f2328" text-anchor="start" font-weight="normal">FACE out: wire to face board VBus *</text>
+<circle cx="40.0" cy="284.0" r="9.0" fill="#8f1d1d" stroke="#ffffff" stroke-width="1"/>
+<text x="40.0" y="288.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">k</text>
+<text x="58.0" y="288.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#1f2328" text-anchor="start" font-weight="normal">XIAO out: cathode of the XIAO diode</text>
+<circle cx="40.0" cy="306.0" r="9.0" fill="#8f1d1d" stroke="#ffffff" stroke-width="1"/>
+<text x="40.0" y="310.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">X</text>
+<text x="58.0" y="310.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#1f2328" text-anchor="start" font-weight="normal">XIAO out: wire to XIAO 5V</text>
+<circle cx="40.0" cy="328.0" r="9.0" fill="#1f2328" stroke="#ffffff" stroke-width="1"/>
+<text x="40.0" y="332.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+<text x="58.0" y="332.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#1f2328" text-anchor="start" font-weight="normal">amp GND</text>
+<circle cx="40.0" cy="350.0" r="9.0" fill="#1f2328" stroke="#ffffff" stroke-width="1"/>
+<text x="40.0" y="354.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">3</text>
+<text x="58.0" y="354.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#1f2328" text-anchor="start" font-weight="normal">XIAO GND</text>
+<circle cx="40.0" cy="372.0" r="9.0" fill="#1f2328" stroke="#ffffff" stroke-width="1"/>
+<text x="40.0" y="376.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">2</text>
+<text x="58.0" y="376.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#1f2328" text-anchor="start" font-weight="normal">servo brown</text>
+<circle cx="40.0" cy="394.0" r="9.0" fill="#1f2328" stroke="#ffffff" stroke-width="1"/>
+<text x="40.0" y="398.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">4</text>
+<text x="58.0" y="398.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#1f2328" text-anchor="start" font-weight="normal">face board GND</text>
+<text x="30.0" y="420.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#57606a" text-anchor="start" font-weight="normal">Diode stripe (cathode) on the k pin.</text>
+<text x="30.0" y="438.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#57606a" text-anchor="start" font-weight="normal">USB-C supply: soldered to the node, in through the side walls. * after test 1</text>
+<text x="30.0" y="720.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1f2328" text-anchor="start" font-weight="bold">Signals: each column joins its two pins</text>
+<text x="30.0" y="740.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#57606a" text-anchor="start" font-weight="normal">X row (outer) = from the XIAO pin, inner row = to the device</text>
+<text x="30.0" y="766.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">D0</text>
+<text x="70.0" y="766.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="start" font-weight="normal">XIAO D0  →  amp BCLK</text>
+<text x="30.0" y="790.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">D1</text>
+<text x="70.0" y="790.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="start" font-weight="normal">XIAO D1  →  amp LRC</text>
+<text x="30.0" y="814.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">D2</text>
+<text x="70.0" y="814.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="start" font-weight="normal">XIAO D2  →  amp DIN</text>
+<text x="30.0" y="838.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">D4</text>
+<text x="70.0" y="838.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="start" font-weight="normal">XIAO D4  →  servo orange</text>
+<text x="30.0" y="862.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">D6</text>
+<text x="70.0" y="862.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="start" font-weight="normal">XIAO D6  →  face board RXD</text>
+<text x="30.0" y="886.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">D7</text>
+<text x="70.0" y="886.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="start" font-weight="normal">XIAO D7  →  face board TXD</text>
+<text x="450.0" y="690.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1f2328" text-anchor="start" font-weight="bold">Cut through a node (across the rows)</text>
+<rect x="470.0" y="885.1" width="167.2" height="154.9" rx="0.0" fill="#e9ecef" stroke="#3b4148" stroke-width="1.2" opacity="1.0"/>
+<rect x="500.8" y="885.1" width="118.8" height="55.9" rx="0.0" fill="#ffffff" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="517.5" y="941.0" width="85.4" height="72.6" rx="0.0" fill="#ffffff" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="470.0" y="858.7" width="167.2" height="26.4" rx="0.0" fill="#3b4148" stroke="#1f2328" stroke-width="1.0" opacity="1.0"/>
+<rect x="560.2" y="885.1" width="55.9" height="55.9" rx="0.0" fill="#1f2328" stroke="#000000" stroke-width="0.8" opacity="1.0"/>
+<rect x="573.8" y="858.7" width="28.6" height="26.4" rx="0.0" fill="#ffffff" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="581.1" y="750.9" width="14.1" height="256.1" rx="0.0" fill="#e3b341" stroke="#7d5a00" stroke-width="0.8" opacity="1.0"/>
+<ellipse cx="588.1" cy="999.3" rx="13.2" ry="7.7" fill="#c0c6cc" stroke="#57606a"/>
+<rect x="504.3" y="885.1" width="55.9" height="55.9" rx="0.0" fill="#1f2328" stroke="#000000" stroke-width="0.8" opacity="1.0"/>
+<rect x="518.0" y="858.7" width="28.6" height="26.4" rx="0.0" fill="#ffffff" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="525.2" y="750.9" width="14.1" height="256.1" rx="0.0" fill="#e3b341" stroke="#7d5a00" stroke-width="0.8" opacity="1.0"/>
+<ellipse cx="532.3" cy="999.3" rx="13.2" ry="7.7" fill="#c0c6cc" stroke="#57606a"/>
+<path d="M532.3,999.3 L588.1,999.3" stroke="#8a9099" stroke-width="3.0" fill="none" stroke-linecap="round"/>
+<path d="M621.8,750.9 L637.2,750.9" stroke="#57606a" stroke-width="1.0" fill="none" stroke-linecap="round"/>
+<text x="641.6" y="754.9" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal">pin, 4.9 mm above the lid: the Dupont end goes here</text>
+<path d="M621.8,871.9 L637.2,871.9" stroke="#57606a" stroke-width="1.0" fill="none" stroke-linecap="round"/>
+<text x="641.6" y="875.9" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal">lid (1.2 mm, square holes)</text>
+<path d="M621.8,912.4 L637.2,912.4" stroke="#57606a" stroke-width="1.0" fill="none" stroke-linecap="round"/>
+<text x="641.6" y="916.4" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal">header body, clamped by the lid</text>
+<path d="M621.8,941.0 L637.2,941.0" stroke="#57606a" stroke-width="1.0" fill="none" stroke-linecap="round"/>
+<text x="641.6" y="945.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal">body rests on a printed ledge</text>
+<path d="M621.8,999.3 L637.2,999.3" stroke="#57606a" stroke-width="1.0" fill="none" stroke-linecap="round"/>
+<text x="641.6" y="1003.3" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal">bare wire soldered along the tail tips = the node</text>
+<path d="M621.8,1026.8 L637.2,1026.8" stroke="#57606a" stroke-width="1.0" fill="none" stroke-linecap="round"/>
+<text x="641.6" y="1030.8" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="normal">base, sits on the tray floor</text>
+<text x="1050.0" y="625.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1f2328" text-anchor="start" font-weight="bold">Where it lies on the v6 tray</text>
+<text x="1050.0" y="643.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#57606a" text-anchor="start" font-weight="normal">plan view, front (camera) to the right</text>
+<circle cx="1240.0" cy="815.0" r="144.0" fill="#f3f5f7" stroke="#57606a" stroke-width="1.6"/>
+<rect x="1303.0" y="757.8" width="50.4" height="152.6" rx="0.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.0" opacity="0.8"/>
+<text x="1328.2" y="750.2" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#1d4ed8" text-anchor="middle" font-weight="normal">pod</text>
+<circle cx="1268.9" cy="726.0" r="16.2" fill="#e5d9f2" stroke="#7e57c2" stroke-width="1.0"/>
+<circle cx="1268.9" cy="904.0" r="16.2" fill="#e5d9f2" stroke="#7e57c2" stroke-width="1.0"/>
+<circle cx="1186.3" cy="738.3" r="16.2" fill="#e5d9f2" stroke="#7e57c2" stroke-width="1.0"/>
+<circle cx="1186.3" cy="891.7" r="16.2" fill="#e5d9f2" stroke="#7e57c2" stroke-width="1.0"/>
+<circle cx="1240.0" cy="685.4" r="12.6" fill="#fdebd0" stroke="#b9770e" stroke-width="1.0"/>
+<circle cx="1240.0" cy="944.6" r="12.6" fill="#fdebd0" stroke="#b9770e" stroke-width="1.0"/>
+<circle cx="1133.8" cy="740.7" r="12.6" fill="#fdebd0" stroke="#b9770e" stroke-width="1.0"/>
+<circle cx="1133.8" cy="889.3" r="12.6" fill="#fdebd0" stroke="#b9770e" stroke-width="1.0"/>
+<rect x="1093.1" y="786.2" width="49.7" height="57.6" rx="0.0" fill="#1f6f5c" stroke="#0b3d32" stroke-width="1.0" opacity="0.85"/>
+<text x="1117.6" y="856.4" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#0b3d32" text-anchor="middle" font-weight="bold">USB-C</text>
+<rect x="1146.4" y="793.4" width="14.4" height="43.2" rx="0.0" fill="#e8e2d0" stroke="#8c7b45" stroke-width="1.0" opacity="1.0"/>
+<rect x="1247.2" y="793.4" width="14.4" height="43.2" rx="0.0" fill="#e8e2d0" stroke="#8c7b45" stroke-width="1.0" opacity="1.0"/>
+<rect x="1182.4" y="699.8" width="43.2" height="14.4" rx="0.0" fill="#e8e2d0" stroke="#8c7b45" stroke-width="1.0" opacity="1.0"/>
+<rect x="1182.4" y="915.8" width="43.2" height="14.4" rx="0.0" fill="#e8e2d0" stroke="#8c7b45" stroke-width="1.0" opacity="1.0"/>
+<rect x="1166.2" y="761.0" width="75.6" height="108.0" rx="0.0" fill="#cfd5dc" stroke="#1f2328" stroke-width="1.6" opacity="1.0"/>
+<rect x="1181.0" y="792.7" width="81.0" height="44.6" rx="0.0" fill="none" stroke="#c2410c" stroke-width="1.3" opacity="1.0" stroke-dasharray="5 4"/>
+<rect x="1258.7" y="839.1" width="20.9" height="21.2" rx="0.0" fill="none" stroke="#c2410c" stroke-width="1.2" opacity="1.0" stroke-dasharray="3 3"/>
+<text x="1268.8" y="870.8" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" fill="#c2410c" text-anchor="middle" font-weight="normal">cable opening</text>
+<text x="1222.0" y="806.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" fill="#c2410c" text-anchor="middle" font-weight="normal">servo above</text>
+<text x="1050.0" y="985.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#57606a" text-anchor="start" font-weight="normal">Case x -20.5..0.5, y -15..15 (v6 world); 1.5 mm to the two saddles,</text>
+<text x="1050.0" y="1003.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#57606a" text-anchor="start" font-weight="normal">0.8 mm to the frame-leg pads; checked against the tray STL.</text>
+<text x="1050.0" y="1021.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#57606a" text-anchor="start" font-weight="normal">Two cable ties through the saddles at the ends hold it down.</text>
+<text x="1050.0" y="1039.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#57606a" text-anchor="start" font-weight="normal">Plugged Dupont ends reach about z 25, the deck is at z 35;</text>
+<text x="1050.0" y="1057.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#57606a" text-anchor="start" font-weight="normal">no pin under the servo (its body comes down to z 19.75).</text>
+<text x="1050.0" y="1075.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#57606a" text-anchor="start" font-weight="normal">Spare saddles (top and bottom) are for the amp.</text>
+</svg>

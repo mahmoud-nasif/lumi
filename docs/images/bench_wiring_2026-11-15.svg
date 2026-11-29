@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1200" viewBox="0 0 1480 1200" font-family="DejaVu Sans, Arial, sans-serif" font-size="14">
+  <defs>
+    <g id="gnd"><line x1="-12" y1="0" x2="12" y2="0"/><line x1="-8" y1="5" x2="8" y2="5"/><line x1="-4" y1="10" x2="4" y2="10"/></g>
+    <g id="diode"><polygon points="-12,0 12,0 0,22" fill="#e8590c" stroke="none"/><line x1="-12" y1="23" x2="12" y2="23" stroke="#222" stroke-width="3"/></g>
+  </defs>
+  <rect width="1480" height="1200" fill="#ffffff"/>
+
+  <text x="30" y="42" font-size="24" font-weight="bold" fill="#111">Lumi bench wiring, 2026-11-15: XIAO + face board + amp + SG90</text>
+  <text x="30" y="68" fill="#444">All boxes are on the bench now. The LED ring is dropped (D3 is free). Pins are the proposal in docs/HARDWARE.md: check them against the Seeed wiki.</text>
+
+  <!-- legend -->
+  <g transform="translate(1000,100)" fill="#222">
+    <line x1="0" y1="0" x2="40" y2="0" stroke="#d1242f" stroke-width="4"/><text x="50" y="5">12 V</text>
+    <line x1="0" y1="24" x2="40" y2="24" stroke="#e8590c" stroke-width="4"/><text x="50" y="29">+5 V</text>
+    <line x1="0" y1="48" x2="40" y2="48" stroke="#222" stroke-width="3"/><text x="50" y="53">GND (every ground symbol is the same point: the GND strip)</text>
+    <line x1="0" y1="72" x2="40" y2="72" stroke="#1f6feb" stroke-width="2.5"/><text x="50" y="77">signal, 3.3 V logic</text>
+    <line x1="0" y1="96" x2="40" y2="96" stroke="#7c3aed" stroke-width="4"/><text x="50" y="101">USB-C data cable to the PC</text>
+    <line x1="0" y1="120" x2="40" y2="120" stroke="#0a7d6b" stroke-width="4"/><text x="50" y="125">speaker output (bridge-tied, neither wire is GND)</text>
+  </g>
+
+  <!-- what changed -->
+  <rect x="985" y="252" width="480" height="66" rx="8" fill="#fff8e1" stroke="#b54708" stroke-width="1.5"/>
+  <text x="997" y="272" font-weight="bold" font-size="13" fill="#b54708">Changes against power_wiring_v4</text>
+  <text x="997" y="289" font-size="12">Ring, R1, C3 removed. Amp, speaker stand-in, face board added.</text>
+  <text x="997" y="305" font-size="12">Face board runs from its own USB-C, not from the 5 V bus (no D2).</text>
+
+  <!-- ===== 12 V chain ===== -->
+  <rect x="30" y="110" width="170" height="160" rx="8" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+  <text x="115" y="175" text-anchor="middle" font-weight="bold">12 V 5 A</text>
+  <text x="115" y="195" text-anchor="middle">adapter</text>
+  <text x="190" y="145" text-anchor="end">+</text><text x="190" y="245" text-anchor="end">−</text>
+
+  <rect x="250" y="110" width="160" height="160" rx="8" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+  <text x="330" y="170" text-anchor="middle" font-weight="bold">J1 DC jack</text>
+  <text x="330" y="190" text-anchor="middle">5.5 × 2.1, female</text>
+  <text x="330" y="210" text-anchor="middle" font-size="12">centre = + (check</text>
+  <text x="330" y="225" text-anchor="middle" font-size="12">with a meter first)</text>
+
+  <g stroke="#d1242f" stroke-width="4" fill="none">
+    <line x1="200" y1="150" x2="250" y2="150"/>
+    <line x1="410" y1="150" x2="470" y2="150"/>
+    <line x1="540" y1="150" x2="620" y2="150"/>
+  </g>
+  <g stroke="#222" stroke-width="3" fill="none">
+    <line x1="200" y1="240" x2="250" y2="240"/>
+    <line x1="410" y1="240" x2="620" y2="240"/>
+  </g>
+  <rect x="470" y="138" width="70" height="24" rx="4" fill="#fff" stroke="#222" stroke-width="2"/>
+  <line x1="470" y1="150" x2="540" y2="150" stroke="#222" stroke-width="1.5"/>
+  <text x="505" y="128" text-anchor="middle" font-weight="bold">F1 5 A</text>
+  <text x="505" y="180" text-anchor="middle" font-size="12">inline fuse</text>
+  <text x="505" y="195" text-anchor="middle" font-size="12">on +12 V</text>
+
+  <rect x="620" y="100" width="240" height="180" rx="8" fill="#eaf2ff" stroke="#222" stroke-width="2"/>
+  <text x="740" y="158" text-anchor="middle" font-weight="bold" font-size="16">XL4015 buck</text>
+  <text x="740" y="180" text-anchor="middle">12 V → 5.1 V</text>
+  <text x="740" y="205" text-anchor="middle" font-size="12" fill="#b42318" font-weight="bold">set OUT to 5.1 V with a meter</text>
+  <text x="740" y="221" text-anchor="middle" font-size="12" fill="#b42318" font-weight="bold">BEFORE anything is connected</text>
+  <text x="628" y="155" font-size="12">IN+</text><text x="628" y="245" font-size="12">IN−</text>
+  <text x="852" y="155" font-size="12" text-anchor="end">OUT+</text><text x="852" y="245" font-size="12" text-anchor="end">OUT−</text>
+
+  <polyline points="860,150 900,150 900,330" stroke="#e8590c" stroke-width="4" fill="none"/>
+  <polyline points="860,240 880,240 880,275" stroke="#222" stroke-width="3" fill="none"/>
+  <use href="#gnd" x="880" y="275" stroke="#222" stroke-width="3"/>
+
+  <!-- ===== +5 V bus ===== -->
+  <line x1="130" y1="330" x2="920" y2="330" stroke="#e8590c" stroke-width="6"/>
+  <text x="560" y="318" font-weight="bold" fill="#b54708">+5 V bus (distribution strip)</text>
+  <g fill="#e8590c"><circle cx="150" cy="330" r="6"/><circle cx="440" cy="330" r="6"/><circle cx="510" cy="330" r="6"/><circle cx="740" cy="330" r="6"/><circle cx="900" cy="330" r="6"/></g>
+
+  <!-- C1 -->
+  <line x1="440" y1="330" x2="440" y2="352" stroke="#e8590c" stroke-width="3"/>
+  <line x1="425" y1="352" x2="455" y2="352" stroke="#222" stroke-width="3"/>
+  <path d="M425 362 Q440 356 455 362" stroke="#222" stroke-width="3" fill="none"/>
+  <line x1="440" y1="360" x2="440" y2="385" stroke="#222" stroke-width="3"/>
+  <use href="#gnd" x="440" y="385" stroke="#222" stroke-width="3"/>
+  <text x="418" y="350" text-anchor="end" font-size="12">+</text>
+  <text x="410" y="372" text-anchor="end" font-weight="bold">C1 1000 µF ≥ 10 V</text>
+  <text x="410" y="388" text-anchor="end" font-size="12">at the strip, stripe = −</text>
+
+  <!-- ===== XIAO ===== -->
+  <line x1="150" y1="330" x2="150" y2="395" stroke="#e8590c" stroke-width="4"/>
+  <use href="#diode" x="150" y="395"/>
+  <line x1="150" y1="418" x2="150" y2="470" stroke="#e8590c" stroke-width="4"/>
+  <text x="170" y="410" font-weight="bold">D1 1N5819</text>
+  <text x="170" y="426" font-size="12">stripe toward the XIAO</text>
+
+  <rect x="100" y="470" width="320" height="290" rx="8" fill="#eafbea" stroke="#222" stroke-width="2"/>
+  <text x="150" y="490" text-anchor="middle" font-size="12">5V pin</text>
+  <text x="265" y="515" text-anchor="middle" font-weight="bold" font-size="16">XIAO ESP32-S3 Sense</text>
+  <text x="265" y="536" text-anchor="middle" font-size="12">OV5640 camera + PDM mic on board</text>
+  <text x="265" y="566" text-anchor="middle" font-size="12">5 V from the bus through D1.</text>
+  <text x="265" y="582" text-anchor="middle" font-size="12">USB and the bus may be on together.</text>
+  <text x="265" y="598" text-anchor="middle" font-size="12">Wi-Fi: http://lumi-head.local/status</text>
+  <text x="112" y="565" font-size="12">GND</text>
+  <polyline points="100,560 75,560 75,585" stroke="#222" stroke-width="3" fill="none"/>
+  <use href="#gnd" x="75" y="585" stroke="#222" stroke-width="3"/>
+  <!-- USB tab -->
+  <rect x="86" y="625" width="14" height="40" fill="#7c3aed"/>
+  <text x="112" y="642" font-size="12" fill="#7c3aed" font-weight="bold">USB-C (data cable) ← PC</text>
+  <text x="112" y="658" font-size="11" fill="#7c3aed">flash, serial, servo / mic commands</text>
+  <g font-size="12" fill="#1f6feb">
+    <text transform="translate(205,752) rotate(-90)">D6 TX / D7 RX</text>
+    <text transform="translate(355,752) rotate(-90)">D4 (GPIO5)</text>
+    <text transform="translate(305,752) rotate(-90)">D0 D1 D2</text>
+  </g>
+  <text transform="translate(255,752) rotate(-90)" font-size="12" fill="#999">D3 free</text>
+
+  <!-- signal routes -->
+  <g stroke="#1f6feb" stroke-width="2.5" fill="none">
+    <polyline points="350,760 350,800 600,800 600,700"/>
+    <polyline points="300,760 300,830 800,830 800,700" stroke-width="5"/>
+    <polyline points="200,760 200,890 1290,890 1290,760" stroke-width="4"/>
+  </g>
+  <g font-size="12" fill="#1f6feb">
+    <text x="400" y="794">servo PWM</text>
+    <text x="470" y="824">I2S, 3 wires: D0→BCLK, D1→LRC, D2→DIN</text>
+    <text x="470" y="884">UART, 2 wires: D6 TX → RXD, D7 RX ← TXD (plus the GND wire)</text>
+  </g>
+
+  <!-- ===== SG90 ===== -->
+  <line x1="510" y1="330" x2="510" y2="470" stroke="#e8590c" stroke-width="4"/>
+  <text x="518" y="420" font-size="12">direct from the bus</text>
+  <rect x="470" y="470" width="170" height="230" rx="8" fill="#eafbea" stroke="#222" stroke-width="2"/>
+  <text x="555" y="505" text-anchor="middle" font-weight="bold" font-size="16">SG90 servo</text>
+  <text x="482" y="535" font-size="13">red     → +5 V</text>
+  <text x="482" y="555" font-size="13">brown → GND</text>
+  <text x="482" y="575" font-size="13">orange ← D4</text>
+  <text x="482" y="610" font-size="12">optional C2 470–1000 µF</text>
+  <text x="482" y="626" font-size="12">across red / brown,</text>
+  <text x="482" y="642" font-size="12">at the servo plug</text>
+  <text x="482" y="682" font-size="11" fill="#b42318">firmware range 30–150°</text>
+  <polyline points="640,660 660,660 660,680" stroke="#222" stroke-width="3" fill="none"/>
+  <use href="#gnd" x="660" y="680" stroke="#222" stroke-width="3"/>
+
+  <!-- ===== amp ===== -->
+  <line x1="740" y1="330" x2="740" y2="470" stroke="#e8590c" stroke-width="4"/>
+  <rect x="700" y="470" width="200" height="230" rx="8" fill="#eafbea" stroke="#222" stroke-width="2"/>
+  <text x="800" y="505" text-anchor="middle" font-weight="bold" font-size="16">MAX98357A amp</text>
+  <text x="800" y="523" text-anchor="middle" font-size="12">(Adafruit 3006)</text>
+  <text x="712" y="553" font-size="12">VIN → +5 V, GND → GND</text>
+  <text x="712" y="573" font-size="12">BCLK ← D0, LRC ← D1,</text>
+  <text x="712" y="589" font-size="12">DIN ← D2</text>
+  <text x="712" y="613" font-size="12">SPK+ / SPK− → speaker</text>
+  <text x="712" y="633" font-size="12">GAIN, SD: leave open</text>
+  <polyline points="900,660 920,660 920,680" stroke="#222" stroke-width="3" fill="none"/>
+  <use href="#gnd" x="920" y="680" stroke="#222" stroke-width="3"/>
+
+  <!-- ===== speaker ===== -->
+  <g stroke="#0a7d6b" stroke-width="4" fill="none">
+    <line x1="900" y1="565" x2="950" y2="565"/>
+    <line x1="900" y1="595" x2="950" y2="595"/>
+  </g>
+  <text x="905" y="558" font-size="12" fill="#0a7d6b">SPK+</text>
+  <text x="905" y="612" font-size="12" fill="#0a7d6b">SPK−</text>
+  <rect x="950" y="500" width="150" height="130" rx="8" fill="#fafafa" stroke="#666" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="1025" y="525" text-anchor="middle" font-weight="bold" font-size="14">Speaker</text>
+  <text x="1025" y="545" text-anchor="middle" font-size="11">stand-in now:</text>
+  <text x="1025" y="560" text-anchor="middle" font-size="11">any 4–8 Ω speaker</text>
+  <text x="1025" y="575" text-anchor="middle" font-size="11">or an earbud driver,</text>
+  <text x="1025" y="590" text-anchor="middle" font-size="11">volume low</text>
+  <text x="1025" y="614" text-anchor="middle" font-size="11" fill="#999">real one: not yet chosen</text>
+
+  <!-- ===== face board ===== -->
+  <rect x="1120" y="470" width="320" height="290" rx="8" fill="#eafbea" stroke="#222" stroke-width="2"/>
+  <text x="1280" y="505" text-anchor="middle" font-weight="bold" font-size="16">Waveshare 2.1B face board</text>
+  <text x="1280" y="523" text-anchor="middle" font-size="12">use the labelled 4-pin UART header</text>
+  <text x="1132" y="553" font-size="12">GND → GND strip</text>
+  <text x="1132" y="573" font-size="12">TXD → XIAO D7 (RX)</text>
+  <text x="1132" y="589" font-size="12">RXD ← XIAO D6 (TX)</text>
+  <text x="1132" y="609" font-size="12">3V3 pin: not connected</text>
+  <text x="1132" y="637" font-size="12" fill="#b42318" font-weight="bold">12-pin VBus (pin 2): NOT connected,</text>
+  <text x="1132" y="653" font-size="12" fill="#b42318">VBus as an input is unverified.</text>
+  <text x="1132" y="673" font-size="12" fill="#b42318">12-pin: pin 1 side not confirmed.</text>
+  <rect x="1106" y="700" width="14" height="40" fill="#7c3aed"/>
+  <text x="1132" y="717" font-size="12" fill="#7c3aed" font-weight="bold">USB-C, native port ← PC</text>
+  <text x="1132" y="733" font-size="11" fill="#7c3aed">power + flash (the other port is USB-to-UART)</text>
+  <polyline points="1440,660 1455,660 1455,680" stroke="#222" stroke-width="3" fill="none"/>
+  <use href="#gnd" x="1455" y="680" stroke="#222" stroke-width="3"/>
+
+  <!-- ===== notes ===== -->
+  <rect x="30" y="935" width="1420" height="235" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="50" y="962" font-weight="bold" font-size="15">Bring-up order (one step at a time, meter in hand)</text>
+  <g font-size="13" fill="#222">
+    <text x="50" y="987">1. XL4015 only: jack + fuse + XL4015, turn the trimmer until OUT reads 5.1 V with nothing connected.</text>
+    <text x="50" y="1009">2. Face board alone on its own USB-C: Waveshare demo, display and touch work (T6).</text>
+    <text x="50" y="1031">3. Add the 3 UART wires: 1000 numbered lines echoed with none lost, then a higher baud rate (T7).</text>
+    <text x="50" y="1053">4. Add C1 and the SG90 on the bus: sweep 30–150°, bus stays above 4.8 V, no XIAO reset (T8).</text>
+    <text x="50" y="1075">5. Add the amp and a stand-in speaker: a 440 Hz tone at low volume, the amp stays cool (H2).</text>
+    <text x="50" y="1097">6. Everything together: streaming + servo + tone, no resets.</text>
+    <text x="50" y="1119">Servo / mic / snapshot commands need the XIAO USB link. If the port vanishes, status still works over Wi-Fi.</text>
+    <text x="50" y="1141">Wire: 20–22 AWG for 12 V and the 5 V bus, thinner for signals. Fuse F1 next to the jack, on the + wire.</text>
+    <text x="780" y="987" fill="#b42318" font-weight="bold">Never connect the amp outputs to a PC line-in or a 3.5 mm jack.</text>
+    <text x="780" y="1009">Neither speaker wire goes to GND; the outputs are bridge-tied.</text>
+    <text x="780" y="1037" fill="#b42318" font-weight="bold">Never connect 12 V and USB-C power (Adafruit 4090) at once.</text>
+    <text x="780" y="1059">5 V side ground = XL4015 OUT− (the GND strip). IN− only to the jack.</text>
+    <text x="780" y="1081">Electrolytic caps: stripe = minus. 1N5819: stripe = cathode.</text>
+    <text x="780" y="1103">Not used: the 1–5 V step-up module. 12 V destroys it.</text>
+    <text x="780" y="1125">The two boards share ground through the UART GND wire and the PC USB ground.</text>
+    <text x="780" y="1147">D4 = servo PWM here; HARDWARE.md still lists D4/D5 as the later servo bus.</text>
+  </g>
+</svg>

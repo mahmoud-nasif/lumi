@@ -1,0 +1,29 @@
+[project]
+name = "lumi-app"
+version = "0.1.0"
+description = "PC brain for the Lumi desk robot: Lumi link v1 client, conversation loop, swappable speech and language backends"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+# The core (link, fake robot, conversation loop, fake backends, tests) needs only numpy.
+dependencies = ["numpy>=1.26"]
+
+[project.optional-dependencies]
+# Heavy backends are opt-in and imported lazily, so the light core never pulls them in.
+stt = ["faster-whisper>=1.1"]
+tts = ["piper-tts>=1.3"]
+anthropic = ["anthropic>=2.8"]
+# Only for fake_head.py --mic-device (use the PC microphone as the robot's microphone).
+mic = ["sounddevice>=0.5"]
+
+[dependency-groups]
+# anthropic is small (pure Python plus pydantic) and lets the R2 test capture a real request body.
+dev = ["pytest>=8", "anthropic>=2.8"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+# -p no:...: this PC sources ROS 2, whose PYTHONPATH brings pytest plugins that break here.
+addopts = "-q -p no:launch_testing -p no:launch_ros -p no:ament_lint -p no:ament_flake8 -p no:ament_copyright -p no:ament_pep257 -p no:ament_xmllint"

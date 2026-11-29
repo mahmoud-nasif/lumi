@@ -1,0 +1,81 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Lumi — what stays on the workbench and never goes to GitHub
+# ─────────────────────────────────────────────────────────────────────────────
+
+# ── The lab: engineering journal, decisions, design history, datasheets ──────
+# Private by design. lab/ is its own git repository (see lab/README.md locally).
+/lab/
+CLAUDE.local.md
+.claude/
+
+# ── Secrets and per-machine settings ─────────────────────────────────────────
+.env
+.env.*
+!.env.example
+firmware/config/.env
+pc/lumi_app/config.toml
+firmware/xiao_head/src/secret.h
+
+# ── Generated design output (rebuilt by the scripts in pc/ and cad/) ─────────
+# Face renders, iteration rounds and contact sheets
+/design/
+# CAD exports: STL / 3MF / STEP / GLB. Print files ship as GitHub Release assets.
+/exports/
+cad/renders/
+*.step
+*.stp
+*.3mf
+*.glb
+*.gcode
+*.gcode.3mf
+
+# ── Third-party files we may not redistribute ────────────────────────────────
+# Vendor 3D models (Waveshare, Seeed, Adafruit, Tower Pro): see cad/vendor/README.md
+cad/vendor/*.xbf
+# Waveshare drivers: rebuilt by firmware/tools/fetch_waveshare_drivers.py
+firmware/*/src/vendor/*.cpp
+firmware/*/src/vendor/*.h
+
+# ── Models and voices (downloaded, large) ────────────────────────────────────
+pc/lumi_app/voices/
+pc/models/
+*.onnx
+*.onnx.json
+
+# ── Recordings, captures, logs (personal data) ───────────────────────────────
+pc/recordings/
+pc/captures/
+pc/logs/
+pc/lumi_app/logs/
+*.wav
+*.csv
+
+# ── Build output ─────────────────────────────────────────────────────────────
+.pio/
+firmware/*/assets/*.bin
+!firmware/face_board/assets/lumi.bin
+!firmware/face_board_glass_v1/assets/lumi.bin
+*.elf
+*.map
+pc/host_face/out/
+
+# ── Python ───────────────────────────────────────────────────────────────────
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+*.whl
+
+# ── Editors and OS ───────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+*:Zone.Identifier

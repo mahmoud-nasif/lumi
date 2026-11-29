@@ -1,0 +1,89 @@
+# Lumi PC app settings. Copy to config.toml (git-ignored) and edit there.
+# No keys in here: the Anthropic key is read from the environment variable named below.
+
+[link]
+host = "lumi-head.local"   # 127.0.0.1 for fake_head.py (or pass --host)
+control_port = 8100
+mic_port = 8101
+speaker_port = 8102
+reply_timeout_s = 5.0   # >= 4 s: slow robot commands delay replies
+
+[robot]
+name = "Lumi"            # what you call your robot: the wake name, the model's prompt and the recogniser's hint all follow it
+aliases = []              # more names it answers to, e.g. ["lumie"]; with a name other than Lumi, listing Whisper's spellings of it helps
+
+[session]
+profile = "default"        # "kids" later; travels with every turn
+default_language = "en"    # used until the first transcript says otherwise
+history_turns = 6          # turns of text history sent to the brain
+
+[conversation]
+# Optional: your own COMPLETE list of wake names (replaces the one built from [robot]); matching ignores case, accents and punctuation.
+# names = ["lumi", "lumie", "lumee", "lumy", "lummy", "loomi", "loomy", "lumi's", "lu mi", "lou me", "loo me", "lummi"]
+fuzzy_names = true         # also accept close variants (similarity >= fuzzy_threshold)
+fuzzy_threshold = 0.85
+follow_up_s = 8.0          # answer without the name for this long after Lumi spoke
+double_tap_listen_s = 8.0  # EV FACE DOUBLE opens a listening window this long
+mute_after_speech_s = 0.3  # half-duplex: mic ignored until this long after EV SPK END
+reactions = true           # canned spoken reactions to face events (lumi_app/reactions.py)
+barge_in_events = ["DOUBLE", "LONG"]  # touch events that cut Lumi off while speaking
+playback_timeout_margin_s = 3.0       # give up waiting for EV SPK END after this extra time
+playback_ahead_s = 0.5     # audio sent this far ahead of playback: Wi-Fi jitter margin vs. how
+                           # early a sentence's face shows (robot buffer is about 1 s)
+
+[vad]
+backend = "energy"         # energy gate with adaptive noise floor (see lumi_app/vad.py)
+frame_ms = 20
+start_margin_db = 10.0     # speech starts this far above the noise floor ...
+start_frames = 3           # ... for this many frames in a row
+end_margin_db = 6.0
+end_silence_ms = 600       # silence that ends an utterance
+min_level_dbfs = -65.0     # never trigger below this; tune with link_check.py's level
+pre_roll_ms = 300
+min_speech_ms = 250
+max_speech_s = 15.0
+
+[stt]
+backend = "faster-whisper"  # or "fake"
+
+[stt.faster_whisper]
+model = "base"             # tiny, base, small ... (bigger = slower and more RAM)
+device = "cpu"
+compute_type = "int8"
+cpu_threads = 4
+languages = ["en", "de"]
+beam_size = 1              # greedy decoding: fastest
+vad_filter = true          # faster-whisper's bundled Silero VAD trims non-speech
+# initial_prompt = ""      # default: the robot's name
+
+[stt.fake]
+transcripts = ["Lumi, how are you today?"]
+default = ""
+
+[brain]
+backend = "anthropic"      # echo | ollama | anthropic
+
+[brain.anthropic]
+model = "claude-opus-5-5"
+effort = "low"             # low keeps the first word fast; medium or high think more
+max_tokens = 4096          # includes thinking; spoken answers are short anyway
+fallbacks = "default"      # server-side refusal fallback; "" to switch off
+api_key_env = "ANTHROPIC_API_KEY"
+
+[brain.ollama]
+url = "http://127.0.0.1:11434"
+model = "llama3.2:3b"      # any model you have pulled with `ollama pull`
+keep_alive = "30m"
+
+[tts]
+backend = "piper"          # or "fake"
+
+[tts.piper]
+# Paths relative to this folder; download with the command in README.md.
+voices = { en = "voices/en_US-lessac-medium.onnx", de = "voices/de_DE-thorsten-medium.onnx" }
+
+[tts.fake]
+seconds_per_char = 0.03
+
+[log]
+turns_csv = "logs/turns.csv"

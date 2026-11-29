@@ -1,0 +1,11 @@
+# Local settings never go into git (keys come from environment variables anyway).
+config.toml
+# Latency logs and recordings are per machine.
+logs/
+recordings/
+# Downloaded models and voices.
+voices/
+models/
+.venv/
+__pycache__/
+.pytest_cache/

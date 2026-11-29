@@ -1,0 +1,4 @@
+.venv/
+captures/
+logs/
+__pycache__/
